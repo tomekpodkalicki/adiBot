@@ -1,0 +1,15 @@
+[HP]
+enabled = True
+threshold = 50
+key = F1
+
+[MANA]
+enabled = True
+threshold = 30
+key = F2
+
+[GENERAL]
+scan_interval = 0.5
+process_name = client.exe
+auto_attach = True
+
